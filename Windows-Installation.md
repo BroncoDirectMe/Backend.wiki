@@ -48,7 +48,7 @@ The project installation steps are the same as the [Frontend Windows Installatio
 3. Enter in your user credentials (not root) created during the [MySQL Configuration](https://github.com/BroncoDirectMe/Backend/wiki/Windows-Installation#mysql-configuration) section.
 - Note: the user credentials are unique for everyone because this is a local instance. Copying the user credentials of the screenshot will not work.
 
-<img width="364" alt="image" src="https://github.com/BroncoDirectMe/Backend/assets/34526187/511ce4d0-8882-408c-a80d-6ebb9c9e2227">
+<img width="364" alt="image" src="https://github.com/BroncoDirectMe/Backend/assets/34526187/511ce4d0-8882-408c-a80d-6ebb9c9e2227"> <br>
 4. If correctly done, running the project will result in a message of "MySQL Server successfully starting". 
 
 ## Project Dependency Installation
