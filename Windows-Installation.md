@@ -5,11 +5,35 @@
 - [Git](https://git-scm.com/downloads)
 - [VSCode](https://code.visualstudio.com/download) (Recommended)
   - Note: We highly recommend using VSCode for your IDE because of the extension integration.
-- [MySQL](https://dev.mysql.com/downloads/installer/) (Community Server Recommended)
-  - Note: You will need to create a MySQL account with a username and password. You will need this information later.
+- [MySQL](https://dev.mysql.com/downloads/installer/)
 
 ## Configuration 
 The configuration steps for VSCode and Git are the same as the [Frontend Windows Installation Guide](https://github.com/BroncoDirectMe/Frontend/wiki/Windows-Installation#configuration).
+
+### MySQL Configuration
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/aa043c2a-bac9-4fc7-aefe-27aea52d355b) <br>
+1. Install [MySQL](https://dev.mysql.com/downloads/installer/) and choose the larger installation (mysql-installer-community).
+- Note: You DO NOT HAVE TO MAKE AN ORACLE ACCOUNT. Just click `No thanks, just start my download`
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/327184a5-9e83-43e8-bc37-ee48d9125d48) <br>
+2. Select the "Full" option.
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/371cafa1-8bc6-4fc8-932e-8384608dd8c7) <br>
+3. If needed, opt to install C++.
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/e9441798-37b5-4c4e-84d1-ef13da1fddfe) <br>
+4. All of these packages should appear in the installation window if you configured the installer correctly.
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/2ecea159-ab89-4807-bf3a-0b0fd8f43ce9) <br>
+5. After clicking next for configuring the MySQL server, PLEASE REMEMBER TO SAVE YOUR ROOT PASSWORD WHEN INPUTTING IT. IT'S STUPID HARD TO CHANGE IT.
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/586267f9-e9c5-4c08-8c30-204881a250a6) <br>
+6. Create a new user with the `Add user` button. WRITE DOWN THE USERNAME AND PASSWORD
+
+![image](https://github.com/BroncoDirectMe/Backend/assets/34526187/7ddc04b1-2416-4145-b21d-2af78aa1807c) <br>
+7. Continue clicking next until you reach Finish. No setup is needed for `MySQL Router` or `Samples and Examples`. You should see this when you're complete.
+
+8. .env instructions
 
 ## Project Installation
 The project installation steps are the same as the [Frontend Windows Installation Guide](https://github.com/BroncoDirectMe/Frontend/wiki/Windows-Installation#project-installation).
